@@ -1,1 +1,19 @@
-# Cultura-digital-1
+<HTML><HEAD>
+PRACTICA CULTURA DIGITAL 1
+</TITLE>
+<HEAD>
+<BODY bgcolor="#87CEEB" text="white">
+<h1><center>PRACTICA 1 CULTURA DIGITAL<br>
+GRUPO 102
+</H1></CENTER><BR>
+  <MARQUEE BGCOLOR="WHITE"SCROLLAMOUNT="25">
+    <font face="stencil"size="7"color="#191970">
+      MARCO EMMANUEL CALDERON MARTINEZ
+      </FONT>
+      </MARQUEE>
+      <BR><BR>
+        <MARQUEE BGCOLOR="WHITE"SCROLLAMOUNT="25"DIRECTION="RIGHT">
+          <FONT FACE"CASTELLAR"SIZE="7"COLOR="#191970">
+            CULTURA DIGITAL 1 9-OCTUBRE.2025
+            </FONT>
+            </MARQUEE>
